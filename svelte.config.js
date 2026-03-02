@@ -9,7 +9,7 @@ const adapter = process.env.DEPLOY_TARGET === 'node'
 const config = {
 	kit: {
 		adapter,
-		paths: { base: '/v1' },
+		paths: { base: '/v1', relative: false },
 	},
 };
 
