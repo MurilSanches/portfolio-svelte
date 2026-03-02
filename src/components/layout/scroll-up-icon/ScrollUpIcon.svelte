@@ -6,6 +6,7 @@
 	import tooltip from '../../tooltip/tooltip';
 	import 'tippy.js/themes/light.css';
 	import 'tippy.js/dist/tippy.css';
+	import { base } from '$app/paths';
 
 	let isScrolled = false;
 
@@ -27,7 +28,7 @@
 		});
 	};
 
-	const src = '/solaire.webp';
+	const src = `${base}/solaire.webp`;
 </script>
 
 <button

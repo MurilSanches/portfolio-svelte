@@ -7,10 +7,12 @@
 	import { switchToLanguage } from '../../../utils/switchToLanguage';
 	import { LANGUAGES } from '../../../constants/languages';
 
+	import { base } from '$app/paths';
+
 	let { isMenuOpen, closeMenu } = $props();
 
-	let USAFlag = '/flags/USA.png';
-	let BRFlag = '/flags/Brazil.png';
+	let USAFlag = `${base}/flags/USA.png`;
+	let BRFlag = `${base}/flags/Brazil.png`;
 </script>
 
 <div

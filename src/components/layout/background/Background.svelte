@@ -1,6 +1,7 @@
 <script>
 	import * as m from '$lib/paraglide/messages.js';
-	let bgImage = '/snowy-ariandel.jpg';
+	import { base } from '$app/paths';
+	let bgImage = `${base}/snowy-ariandel.jpg`;
 </script>
 
 <section

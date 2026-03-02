@@ -1,11 +1,12 @@
 <script>
 	import * as m from '$lib/paraglide/messages.js';
 	import { languageTag } from '$lib/paraglide/runtime';
+	import { base } from '$app/paths';
 
 	import { LANGUAGES } from '../../../constants/languages';
 	import { resume } from '../../../data/resume';
 
-	let bgImage = '/bg.jpg';
+	let bgImage = `${base}/bg.jpg`;
 </script>
 
 <section

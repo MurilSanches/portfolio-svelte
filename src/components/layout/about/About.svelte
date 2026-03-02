@@ -1,7 +1,8 @@
 <script>
 	import * as m from '$lib/paraglide/messages.js';
+	import { base } from '$app/paths';
 
-	let src = '/me.jpg';
+	let src = `${base}/me.jpg`;
 </script>
 
 <section
